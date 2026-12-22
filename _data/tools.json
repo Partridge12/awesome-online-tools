@@ -1604,6 +1604,14 @@
     "featured": false
   },
   {
+    "name": "QRCodeGenerator.dev",
+    "url": "https://qrcodegenerator.dev/",
+    "description": "Free browser-based QR code generator for URLs, Wi-Fi, vCards, and plain text with custom styling and instant SVG or PNG export without sign-up.",
+    "category": "Developer Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "name": "Filenoodle",
     "url": "https://filenoodle.com/",
     "description": "Free browser-based tools to merge, compress, split, convert and sign PDFs, edit images and handle everyday file tasks, with no uploads, account or ads.",
