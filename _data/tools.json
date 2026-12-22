@@ -4426,6 +4426,14 @@
     "featured": false
   },
   {
+    "name": "FreeResumeBuilder.dev",
+    "url": "https://freeresumebuilder.dev/",
+    "description": "Free browser-based ATS-friendly resume builder with instant clean PDF export, local storage privacy, and zero account signup or paywall required.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
