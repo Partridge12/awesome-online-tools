@@ -1775,6 +1775,14 @@
     "featured": false
   },
   {
+    "name": "CompressPDF.dev",
+    "url": "https://compresspdf.dev/",
+    "description": "Free browser-based PDF compressor that reduces PDF file sizes locally on your device with no uploads, watermarks, or account signup required.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
