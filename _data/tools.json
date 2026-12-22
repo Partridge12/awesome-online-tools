@@ -1775,6 +1775,14 @@
     "featured": false
   },
   {
+    "name": "PDFEditor.dev",
+    "url": "https://pdfeditor.dev/",
+    "description": "Free browser-based PDF editor to annotate, merge, split, rotate, and modify PDF pages locally on your device with no uploads or signup required.",
+    "category": "PDF Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Calculator Tools",
     "description": "Free Navy body composition and military fitness calculators with measurement guides and current official standards.",
     "featured": false,
